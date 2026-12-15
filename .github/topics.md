@@ -12,7 +12,7 @@ used. Add new ideas anywhere in the list; blank lines and comments are ignored
 - [x] Why every migration plan needs a rollback story
 - [x] Training people on software: why patience beats documentation: What’s the role of AI
 - [x] The difference between a demo and a product
-- [ ] The most expensive phrase in software: "while we're at it"
+- [x] The most expensive phrase in software: "while we're at it"
 - [ ] What a busy Friday service teaches you about load testing
 - [ ] The quiet power of a well-written handover document
 - [ ] Vendor lock-in is a relationship, not a trap
