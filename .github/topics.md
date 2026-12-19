@@ -51,15 +51,13 @@ used. Add new ideas anywhere in the list; blank lines and comments are ignored
 - [ ] One Place to Manage Your Goals, Tasks, Habits, and Schedule
 - [ ] Reading a room is a technical skill
 - [ ] How AI Can Help You Adapt When Life Doesn't Go According to Plan
-
-
-
-
-
-
-
+- [ ] The Entrepreneur's Challenge: Managing Ideas, Priorities, and Execution
+- [ ] Why Busy Professionals Need More Than a Calendar
+- [ ] Students: Building Better Habits and Staying Consistent
 - [ ] Why we write the rollback plan before the feature
 - [ ] The hidden curriculum of enterprise IT: who to ask, not what to ask
 - [ ] Small businesses deserve enterprise-grade thinking at small-business prices
+- [ ] Personal Growth: Turning Aspirations into Daily Actions
+- [ ] Why Successful People Need Systems to Stay on Track
 - [ ] What my sons taught me about receiving code review
 - [ ] The art of saying no to a feature request without losing the client
