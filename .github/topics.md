@@ -13,7 +13,7 @@ used. Add new ideas anywhere in the list; blank lines and comments are ignored
 - [x] Training people on software: why patience beats documentation: What’s the role of AI
 - [x] The difference between a demo and a product
 - [x] The most expensive phrase in software: "while we're at it"
-- [ ] Why Do We Have So Many Goals but Accomplish So Little?
+- [x] Why Do We Have So Many Goals but Accomplish So Little?
 - [ ] What a busy Friday service teaches you about load testing
 - [ ] The Difference Between Knowing What to Do and Actually Doing It
 - [ ] The quiet power of a well-written handover document
